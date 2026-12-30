@@ -1,0 +1,6 @@
+#!/bin/bash
+verilator --binary -j 0 -Wall -Wno-UNUSEDSIGNAL fifo.v fifo_tb.v --top fifo_tb --timing --CFLAGS "-std=c++20" --trace
+cd obj_dir || { echo "obj_dir not found"; exit 1; }
+make -f Vfifo_tb.mk Vfifo_tb || { echo "Compilation failed"; exit 1; }
+./Vfifo_tb || { echo "Simulation failed"; exit 1; }
+gtkwave dump.vcd
