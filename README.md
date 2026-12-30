@@ -16,3 +16,5 @@ This repository contains Verilog RTL implementations and testbenches from **Modu
 * **HDL:** Verilog
 * **Simulation:** Verilator
 * **Waveform Analysis:** GTKWave
+
+| 32 | [Multi-Clock Domain Subsystem](./multi_clk_domain_subsystem) | Producer-Consumer subsystem bridging 100 MHz write and 40 MHz read clock domains via an 8x8 Asynchronous FIFO |
