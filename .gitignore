@@ -6,3 +6,6 @@ simv*
 *.log
 *.tmp
 runs/
+
+obj_dir/
+*.vcd
